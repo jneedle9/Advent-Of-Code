@@ -1,0 +1,4 @@
+Inputs/
+__pycache__/     # python junk file
+.vscode/         # editor settings
+/bin/

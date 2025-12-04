@@ -1,0 +1,1 @@
+mul(1,1)p@don't()do()2somethingmul(1,2)do()do()don't()mul(1,0)mul(1,0)do()ssmul(1,3)don't()mul(0,0)don't()mul(0,0)do()mul(1,4)don't()mul(0,0)
